@@ -1,7 +1,7 @@
 package Linked_List.Medium;
 
-//Swapping of nodes in a Linked List./
-public class M3 {
+//Swapping of nodes in a Linked List.
+public class swapping_of_nodes {
     static class Node {
         int data;
         Node next;

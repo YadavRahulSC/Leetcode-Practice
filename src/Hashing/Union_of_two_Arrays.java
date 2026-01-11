@@ -5,7 +5,7 @@ package Hashing;
 
 import java.util.*;
 
-public class h2 {
+public class Union_of_two_Arrays {
 
     public static int union(int[] arr1, int[] arr2) {
         HashSet<Integer> hs = new HashSet<>();

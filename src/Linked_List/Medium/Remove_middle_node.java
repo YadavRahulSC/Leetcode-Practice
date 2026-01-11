@@ -1,7 +1,7 @@
 package Linked_List.Medium;
 
 //Remove middle Node from the Linked List.
-public class M2 {
+public class Remove_middle_node {
     static Node head;
 
     class Node {
@@ -61,7 +61,7 @@ public class M2 {
     }
 
     public static void main(String[] args) {
-        M2 m = new M2();
+        Remove_middle_node m = new Remove_middle_node();
 
         m.addLast(1);
         m.addLast(2);

@@ -4,7 +4,7 @@ package Hashing;
 import java.util.*;
 //Intersection of two arrays.
 
-public class h3 {
+public class Intersection_of_two_Arrays {
 
     public static int Intersection(int[] arr1, int[] arr2) {
         HashSet<Integer> hs = new HashSet<>();
