@@ -2,7 +2,7 @@ package Linked_List.Medium;
 
 
 //Length of Loop in Linked List
-public class M4 {
+public class Length_of_Loop {
 
     static class Node {
         int data;

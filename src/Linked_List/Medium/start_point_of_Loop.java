@@ -1,7 +1,7 @@
 package Linked_List.Medium;
 
 //Starting point in a loop in Linked List.
-public class M1 {
+public class start_point_of_Loop {
 
 
     static class Node {
