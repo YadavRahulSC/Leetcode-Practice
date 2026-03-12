@@ -1,6 +1,6 @@
 package Searching.Binary;
 
-//We are using recursive approach to solve this
+//We are using recursive approach to solve this problem
 public class BinarySearch2 {
     public static int BiSearch(int[] arr, int low, int high, int element) {
         if (high >= low) {
@@ -22,10 +22,9 @@ public class BinarySearch2 {
         int high = arr.length - 1;
         int element = 4;
         int result = BiSearch(arr, low, high, element);
-        if (result == -1) {
-            System.out.println("The element cannot be found");
-        } else {
-            System.out.println("The element found at index " + result);
-        }
+
+        String FinalResponse = (result == -1) ? "Element does not found " : "Element found at an index " + result;
+
+        System.out.println(FinalResponse);
     }
 }
